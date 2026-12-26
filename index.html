@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saket Nitin Mungse | Java Backend Developer</title>
+  <meta name="description" content="Portfolio of Saket Nitin Mungse — Final-Year IT Student & Java Backend Developer specializing in Spring Boot, RESTful APIs, Spring Security, JWT, and PostgreSQL." />
+  <meta name="theme-color" content="#03050b" />
+  <link rel="icon" type="image/svg+xml" href="assets/avatar.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Space Background -->
+  <div class="space-bg" id="space-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+    <div class="orb orb-5"></div>
+    <div class="orb orb-6"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <nav class="nav-inner" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo">
+        <i class="fa-solid fa-bolt"></i>
+        <span>SAKET MUNGSE</span>
+      </a>
+
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero reveal revealed">
+      <div class="hero-top">
+        <div class="hero-left">
+          <div class="badge">
+            <i class="fa-solid fa-bolt"></i>
+            <span>Open to Opportunities</span>
+          </div>
+
+          <h1 class="hero-name">Saket Nitin<br />Mungse</h1>
+
+          <div class="tw-wrap" aria-live="polite">
+            <span id="tw"></span><span class="tw-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-sub">
+            Final-Year IT student &amp; Java Backend Developer from Amravati — building scalable, secure RESTful APIs and modern backend systems using Spring Boot, Spring Security, JWT &amp; PostgreSQL.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-p">
+              <i class="fa-solid fa-code-branch"></i>
+              <span>Projects</span>
+            </a>
+            <a href="#contact" class="btn btn-o">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Contact</span>
+            </a>
+            <a href="https://github.com/Saket-Mungse" target="_blank" rel="noopener noreferrer" class="btn btn-gh">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="avatar-ring">
+            <img src="assets/profile.jpg" alt="Saket Nitin Mungse" class="avatar-img" />
+          </div>
+          <p class="avatar-loc">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Amravati, Maharashtra</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-n" data-t="250" data-s="+">0+</div>
+          <div class="stat-l">DSA Problems Solved</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-n" data-t="30" data-s="+">0+</div>
+          <div class="stat-l">RESTful APIs Built</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-n" data-t="8.26" data-d="2" data-s="">0.00</div>
+          <div class="stat-l">B.Tech CGPA / 10</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-n" data-t="100" data-s="%">0%</div>
+          <div class="stat-l">Protected Endpoints Secured</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section reveal">
+      <h2 class="sec-title">// About Me</h2>
+      <div class="glass about-box">
+        <p>
+          I'm <strong class="hl-green">Saket Nitin Mungse</strong>, a Final-Year Information Technology student at SGGSIE&amp;T Nanded with a strong foundation in <strong class="hl-blue">Java, Spring Boot, RESTful APIs, SQL, and modern backend development</strong>.
+        </p>
+        <p>
+          I focus on building scalable applications with layered architecture, clean data validation, and <strong class="hl-blue">JWT-based authentication &amp; authorization</strong> — from dynamic pricing engines using design patterns to AI-powered email backends integrated with Chrome extensions.
+        </p>
+        <p>
+          Passionate about writing <strong class="hl-green">clean, maintainable code</strong>, optimizing application performance, and sharpening my problem-solving through <strong class="hl-green">Data Structures &amp; Algorithms</strong> while continuously expanding my technical expertise.
+        </p>
+
+        <div class="about-tags">
+          <span class="about-tag"><i class="fa-brands fa-java"></i> Java</span>
+          <span class="about-tag"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+          <span class="about-tag"><i class="fa-solid fa-plug"></i> REST APIs</span>
+          <span class="about-tag"><i class="fa-solid fa-shield-halved"></i> Spring Security</span>
+          <span class="about-tag"><i class="fa-solid fa-key"></i> JWT Auth</span>
+          <span class="about-tag"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Universe (Orbiting Solar System) -->
+    <section id="skills" class="skills-bg reveal">
+      <h2 class="sec-title">Technical Universe</h2>
+
+      <div class="solar-w" aria-label="Core Java backend skills orbiting Java">
+        <div class="sun">
+          <i class="fa-brands fa-java"></i>
+          <span class="sun-title">JAVA</span>
+          <span class="sun-sub">Backend Dev</span>
+        </div>
+
+        <div class="orbit orbit-1">
+          <div class="planet p-spring"><span>Spring<br />Boot</span></div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="planet p-rest"><span>REST<br />API</span></div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="planet p-jwt"><span>JWT<br />Auth</span></div>
+        </div>
+        <div class="orbit orbit-4">
+          <div class="planet p-sec"><span>Spring<br />Security</span></div>
+        </div>
+        <div class="orbit orbit-5">
+          <div class="planet p-pg"><span>Postgre<br />SQL</span></div>
+        </div>
+        <div class="orbit orbit-6">
+          <div class="planet p-hib"><span>Hibernate</span></div>
+        </div>
+        <div class="orbit orbit-7">
+          <div class="planet p-jpa"><span>Spring<br />JPA</span></div>
+        </div>
+        <div class="orbit orbit-8">
+          <div class="planet p-ai"><span>Groq AI</span></div>
+        </div>
+      </div>
+
+      <p class="solar-note">
+        <i class="fa-solid fa-star"></i>
+        Core backend skills orbiting Java — each planet is a key technology
+      </p>
+    </section>
+
+    <!-- Full Skill Arsenal -->
+    <section class="arsenal-section reveal">
+      <h2 class="sec-title">Full Skill Arsenal</h2>
+
+      <div class="skill-cat" role="tablist" aria-label="Filter skills by category">
+        <button type="button" class="cat-pill active" data-cat="all">All Skills</button>
+        <button type="button" class="cat-pill" data-cat="languages">Languages</button>
+        <button type="button" class="cat-pill" data-cat="frameworks">Frameworks</button>
+        <button type="button" class="cat-pill" data-cat="tools">Tools</button>
+        <button type="button" class="cat-pill" data-cat="concepts">CS Concepts</button>
+      </div>
+
+      <div class="skills-cloud" id="skills-cloud">
+        <!-- Languages -->
+        <span class="skill-card" data-cat="languages"><i class="fa-brands fa-java" style="color:#f89820"></i> Java</span>
+        <span class="skill-card" data-cat="languages"><i class="fa-solid fa-database" style="color:#336791"></i> SQL</span>
+        <span class="skill-card" data-cat="languages"><i class="fa-solid fa-c" style="color:#659ad2"></i> C</span>
+        <span class="skill-card" data-cat="languages"><i class="fa-brands fa-html5" style="color:#e34f26"></i> HTML</span>
+        <span class="skill-card" data-cat="languages"><i class="fa-brands fa-css3-alt" style="color:#264de4"></i> CSS</span>
+
+        <!-- Frameworks -->
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-leaf" style="color:#6db33f"></i> Spring Boot</span>
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-diagram-project" style="color:#6db33f"></i> Spring MVC</span>
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-shield-halved" style="color:#39ff14"></i> Spring Security</span>
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-cubes" style="color:#bcae79"></i> Hibernate</span>
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-layer-group" style="color:#00d4ff"></i> Spring Data JPA</span>
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-key" style="color:#f7df1e"></i> JWT</span>
+        <span class="skill-card" data-cat="frameworks"><i class="fa-solid fa-plug" style="color:#00d4ff"></i> RESTful APIs</span>
+
+        <!-- Tools -->
+        <span class="skill-card" data-cat="tools"><i class="fa-brands fa-git-alt" style="color:#f05032"></i> Git</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-brands fa-github" style="color:#eef5ff"></i> GitHub</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-paper-plane" style="color:#ff6c37"></i> Postman</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-file-code" style="color:#85ea2d"></i> Swagger</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-feather" style="color:#c71a36"></i> Maven</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-server" style="color:#4db6ac"></i> DBeaver</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-table-columns" style="color:#336791"></i> PostgreSQL</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-laptop-code" style="color:#fe315d"></i> IntelliJ IDEA</span>
+        <span class="skill-card" data-cat="tools"><i class="fa-solid fa-code" style="color:#007acc"></i> VS Code</span>
+
+        <!-- CS Concepts -->
+        <span class="skill-card" data-cat="concepts"><i class="fa-solid fa-sitemap" style="color:#00d4ff"></i> Data Structures</span>
+        <span class="skill-card" data-cat="concepts"><i class="fa-solid fa-gears" style="color:#39ff14"></i> Algorithms</span>
+        <span class="skill-card" data-cat="concepts"><i class="fa-solid fa-database" style="color:#a475e6"></i> DBMS</span>
+        <span class="skill-card" data-cat="concepts"><i class="fa-solid fa-microchip" style="color:#ff9f43"></i> Operating System</span>
+        <span class="skill-card" data-cat="concepts"><i class="fa-solid fa-screwdriver-wrench" style="color:#00d4ff"></i> Software Engineering</span>
+        <span class="skill-card" data-cat="concepts"><i class="fa-solid fa-object-group" style="color:#39ff14"></i> OOP</span>
+      </div>
+    </section>
+
+    <!-- Flagship Projects -->
+    <section id="projects" class="section reveal">
+      <h2 class="sec-title">Flagship Projects</h2>
+
+      <div class="proj-grid">
+        <article class="proj-card">
+          <div class="proj-head">
+            <div class="proj-icon"><i class="fa-solid fa-building"></i></div>
+            <span class="proj-date">May 2026</span>
+          </div>
+          <h3 class="proj-title">Airbnb-Inspired Property Booking System</h3>
+          <ul class="proj-desc-points">
+            <li>Developed <strong>30+ RESTful APIs</strong> using Spring Boot with a layered architecture for authentication, property management, booking, and search modules.</li>
+            <li>Implemented <strong>JWT-based authentication</strong> and authorization, securing <strong>100% of protected endpoints</strong>.</li>
+            <li>Applied the <strong>Decorator Design Pattern</strong> to build an extensible dynamic pricing engine with 5 layered pricing strategies based on occupancy, urgency, and seasonal demand.</li>
+            <li>Engineered a booking workflow with strict validation logic to ensure data consistency and prevent double bookings.</li>
+          </ul>
+          <div class="badges">
+            <span class="bdg">Java</span>
+            <span class="bdg">Spring Boot</span>
+            <span class="bdg">Spring Security</span>
+            <span class="bdg">JWT</span>
+            <span class="bdg">PostgreSQL</span>
+          </div>
+          <div class="proj-actions">
+            <a href="https://github.com/Saket-Mungse" target="_blank" rel="noopener noreferrer" class="proj-link">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub Repo</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <div class="proj-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+            <span class="proj-date">Feb 2026</span>
+          </div>
+          <h3 class="proj-title">AI Email Assistant Backend</h3>
+          <ul class="proj-desc-points">
+            <li>Built a <strong>Spring Boot–based backend</strong> to generate AI-powered email replies using the <strong>Groq AI API</strong>.</li>
+            <li>Developed a custom <strong>Chrome extension</strong> to integrate the system seamlessly with Gmail for real-time smart reply suggestions.</li>
+            <li>Ensured reliable communication through REST APIs and thoroughly validated end-to-end workflows using <strong>Postman</strong>.</li>
+          </ul>
+          <div class="badges">
+            <span class="bdg">Java</span>
+            <span class="bdg">Spring Boot</span>
+            <span class="bdg">Spring MVC</span>
+            <span class="bdg">Groq AI API</span>
+            <span class="bdg">Chrome Extension</span>
+            <span class="bdg">Postman</span>
+          </div>
+          <div class="proj-actions">
+            <a href="https://github.com/Saket-Mungse" target="_blank" rel="noopener noreferrer" class="proj-link">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub Repo</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements & Extra-Curricular Activities -->
+    <section id="achievements" class="section reveal">
+      <h2 class="sec-title">Achievements &amp; Leadership</h2>
+
+      <div class="exp-card">
+        <div class="exp-head">
+          <div class="exp-role">
+            <i class="fa-solid fa-trophy"></i>
+            <span>Competitive Programming &amp; Coding Highlights</span>
+          </div>
+          <span class="exp-date">Ongoing</span>
+        </div>
+        <div class="exp-company">Problem Solving · TCS CodeVita · College Competitions</div>
+        <ul class="exp-ul">
+          <li>Cleared <strong>TCS CodeVita Season 13</strong> Round 1 &amp; Round 2.</li>
+          <li>Solved <strong>250+ DSA problems</strong> across LeetCode, GeeksforGeeks (GFG), and HackerRank.</li>
+          <li>Secured <strong>2nd position</strong> in college-level DSA coding competition among <strong>50+ participants</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="internships-modern">
+        <article class="intern-card-modern">
+          <div class="intern-top">
+            <div class="intern-logo"><i class="fa-solid fa-medal"></i></div>
+            <div>
+              <h3 class="intern-title">State-Level Badminton Player</h3>
+              <p class="intern-org">Amravati District · Maharashtra State Championship</p>
+            </div>
+          </div>
+          <p class="intern-desc">
+            Represented Amravati district in the Maharashtra State Badminton Championship, developing discipline, focus, and high-pressure teamwork.
+          </p>
+        </article>
+
+        <article class="intern-card-modern">
+          <div class="intern-top">
+            <div class="intern-logo"><i class="fa-solid fa-users-gear"></i></div>
+            <div>
+              <h3 class="intern-title">Core Technical Committee Member</h3>
+              <p class="intern-org">ITSA · SGGSIE&amp;T Nanded</p>
+            </div>
+          </div>
+          <p class="intern-desc">
+            Contributing to the Information Technology Students Association (ITSA) by organizing technical initiatives and supporting the student developer community.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section reveal">
+      <h2 class="sec-title">Education</h2>
+
+      <div class="glass edu-wrap">
+        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="edu-body">
+          <h3>B.Tech in Information Technology</h3>
+          <p class="edu-school">Shri Guru Gobind Singh Ji Institute Of Engineering And Technology, Nanded</p>
+          <div class="edu-meta">
+            <span class="edu-score">CGPA: 8.26 / 10</span>
+            <span class="edu-date">Aug 2023 – May 2027</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="internships-modern edu-grid">
+        <article class="intern-card-modern">
+          <div class="intern-top">
+            <div class="intern-logo"><i class="fa-solid fa-school"></i></div>
+            <div>
+              <h3 class="intern-title">Higher Secondary Certificate (HSC)</h3>
+              <p class="intern-org">P.R. Pote Patil Kanishtha Mahavidyalay, Amravati</p>
+            </div>
+          </div>
+          <p class="intern-desc">
+            <strong class="hl-green">Percentage: 70.50%</strong> · Jul 2021 – May 2023
+          </p>
+        </article>
+
+        <article class="intern-card-modern">
+          <div class="intern-top">
+            <div class="intern-logo"><i class="fa-solid fa-book-open"></i></div>
+            <div>
+              <h3 class="intern-title">Secondary School Certificate (SSC)</h3>
+              <p class="intern-org">Narayan Das Laddha High School, Amravati</p>
+            </div>
+          </div>
+          <p class="intern-desc">
+            <strong class="hl-green">Percentage: 76.40%</strong> · Jul 2015 – Apr 2021
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section reveal">
+      <h2 class="sec-title">Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert">
+          <i class="fa-solid fa-certificate"></i>
+          <span>Spring Boot 0 to 100 Cohort 4.0</span>
+        </div>
+        <div class="cert">
+          <i class="fa-brands fa-java"></i>
+          <span>Oracle Java SE-21 Developer Professional</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section connect-glow reveal">
+      <h2 class="sec-title">Let's Connect</h2>
+
+      <div class="connect-grid-modern">
+        <a href="mailto:saketmungse20@gmail.com" class="connect-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h4>Email</h4>
+          <span>saketmungse20@gmail.com</span>
+        </a>
+
+        <a href="tel:+919322155109" class="connect-card">
+          <i class="fa-solid fa-phone"></i>
+          <h4>Phone</h4>
+          <span>+91 9322155109</span>
+        </a>
+
+        <a href="https://github.com/Saket-Mungse" target="_blank" rel="noopener noreferrer" class="connect-card">
+          <i class="fa-brands fa-github"></i>
+          <h4>GitHub</h4>
+          <span>Saket-Mungse</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/saket-nitin-mungse-44530931a/" target="_blank" rel="noopener noreferrer" class="connect-card">
+          <i class="fa-brands fa-linkedin"></i>
+          <h4>LinkedIn</h4>
+          <span>saket-nitin-mungse</span>
+        </a>
+      </div>
+
+      <div class="resume-btn-wrapper">
+        <a href="assets/Saket_Nitin_Mungse_Resume.pdf" download class="resume-glow" id="resume-btn">
+          <i class="fa-solid fa-download"></i>
+          <span>Download Resume</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <p class="resume-toast" id="resume-toast" hidden>
+          Add your PDF as <code>assets/Saket_Nitin_Mungse_Resume.pdf</code> to enable one-click download!
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Space Bot Companion (non-blocking bottom-right) -->
+  <div class="space-bot" id="space-bot" title="Hi! I'm Saket's portfolio buddy" aria-hidden="true">
+    <div class="bot-bubble" id="bot-bubble">Java + Spring Boot!</div>
+    <svg viewBox="0 0 110 120" width="76" height="84" class="bot-svg">
+      <defs>
+        <linearGradient id="botBody" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f2f7ff" />
+          <stop offset="100%" stop-color="#b4c9e8" />
+        </linearGradient>
+        <linearGradient id="botVisor" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#071933" />
+          <stop offset="100%" stop-color="#0e2c52" />
+        </linearGradient>
+      </defs>
+      <!-- Antenna -->
+      <line x1="55" y1="16" x2="55" y2="6" stroke="#00d4ff" stroke-width="3" stroke-linecap="round" />
+      <circle cx="55" cy="5" r="4" fill="#39ff14" />
+      <!-- Head -->
+      <rect x="22" y="16" width="66" height="46" rx="18" fill="url(#botBody)" stroke="#00d4ff" stroke-width="2" />
+      <!-- Visor -->
+      <rect x="31" y="25" width="48" height="28" rx="10" fill="url(#botVisor)" />
+      <!-- Eyes -->
+      <circle cx="44" cy="39" r="6" fill="#00d4ff" />
+      <circle cx="66" cy="39" r="6" fill="#00d4ff" />
+      <circle cx="42" cy="37" r="2" fill="#ffffff" />
+      <circle cx="64" cy="37" r="2" fill="#ffffff" />
+      <!-- Torso -->
+      <rect x="30" y="66" width="50" height="34" rx="12" fill="url(#botBody)" stroke="#00d4ff" stroke-width="1.8" />
+      <circle cx="55" cy="83" r="6" fill="#071933" stroke="#39ff14" stroke-width="2" />
+      <!-- Arms -->
+      <rect x="16" y="70" width="12" height="24" rx="6" fill="url(#botBody)" class="bot-arm-l" />
+      <rect x="82" y="70" width="12" height="24" rx="6" fill="url(#botBody)" class="bot-arm-r" />
+      <!-- Hover Thruster -->
+      <ellipse cx="55" cy="109" rx="18" ry="5" fill="rgba(0,212,255,0.32)" class="bot-glow" />
+    </svg>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Saket Nitin Mungse — Java Backend Developer | Built with <span class="heart">&hearts;</span> and lots of <i class="fa-solid fa-mug-hot coffee"></i></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
